@@ -327,7 +327,7 @@ All files are in the folder `MotivicCoaction`, and each begins with a descriptio
 * F. Brown, *Feynman amplitudes, coaction principle, and cosmic Galois group*, Commun. Number Theory Phys. 11 (2017), [arXiv:1512.06409](https://arxiv.org/abs/1512.06409).
 * F. Brown and C. Dupont, *Single-valued integration and double copy*, J. Reine Angew. Math. 775 (2021), 145–196, [arXiv:1810.07682](https://arxiv.org/abs/1810.07682).
 * F. Brown and C. Dupont, *Lauricella hypergeometric functions, unipotent fundamental groups of the punctured Riemann sphere, and their motivic coactions*, Nagoya Math. J. (2022), [arXiv:1907.06603](https://arxiv.org/abs/1907.06603).
-* E. Panzer and O. Schnetz, *The Galois coaction on $\phi^4$ periods*, Commun. Number Theory Phys. 11 (2017), 657–705, [arXiv:1603.04289](https://arxiv.org/abs/1603.04289).
+* E. Panzer and O. Schnetz, *The Galois coaction on* $\phi^4$ *periods*, Commun. Number Theory Phys. 11 (2017), 657–705, [arXiv:1603.04289](https://arxiv.org/abs/1603.04289).
 * S. Abreu, R. Britto, C. Duhr and E. Gardi, *Diagrammatic Hopf algebra of cut Feynman integrals: the one-loop case*, J. High Energy Phys. 12 (2017) 090, [arXiv:1704.07931](https://arxiv.org/abs/1704.07931).
 * S. Abreu, R. Britto, C. Duhr, E. Gardi and J. Matthew, *From positive geometries to a coaction on hypergeometric functions*, J. High Energy Phys. 02 (2020) 122, [arXiv:1910.08358](https://arxiv.org/abs/1910.08358).
 * A. B. Goncharov, *Galois symmetries of fundamental groupoids and noncommutative geometry*, Duke Math. J. 128 (2005), 209–284, [arXiv:math/0208144](https://arxiv.org/abs/math/0208144).
